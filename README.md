@@ -1,46 +1,45 @@
-# Hi, I'm Jugal Mahendra 👋
+# Jugal Mahendra
 
-**Technology Lead | Senior Java Backend Specialist | Enterprise Modernization | GenAI Engineering**
+**Technology Lead — Enterprise Java, Application Modernization, AI-Enabled Backends**
 
-I am an enterprise software engineer based in the **Austin, Texas area**, with **17+ years of experience** building, modernizing, and supporting Java applications—including **12+ years supporting Apple projects** through Infosys and IT-SCIENT.
+I build, modernize, and run enterprise Java systems: 18+ years in backend engineering, including 12+ years supporting Apple through Infosys and IT-SCIENT, and earlier work for HP through ValueLabs. My focus is legacy modernization to Java 21 / Spring Boot microservices, secure REST APIs, and production reliability — with independent Generative AI projects (RAG, MCP, multi-agent) built on the same engineering discipline.
 
-My core focus is **Java, Spring Boot, microservices, REST APIs, performance optimization, and production reliability**. I also explore Generative AI and agent engineering through independent projects using Python, RAG, LangChain, and MCP.
+Austin, Texas area · [Portfolio](https://jugalmahendra.github.io) · [LinkedIn](https://www.linkedin.com/in/jugal-mahendra) · jugalmahendra@gmail.com
 
-### What I work with
+## Featured projects
 
-- **Backend:** Java 8–21, Spring Framework, Spring Boot, REST APIs, microservices, Redis, asynchronous processing
-- **Data and testing:** SQL, PostgreSQL, MongoDB, Flyway, JUnit, integration testing
-- **Delivery and operations:** Git, Maven, Jenkins, Docker, Ansible, CI/CD, Splunk, Grafana, root cause analysis
-- **AI engineering:** Python, OpenAI APIs, LangChain, retrieval-augmented generation (RAG), AI agents, Model Context Protocol (MCP)
-- **Leadership:** Technical design, code reviews, Agile delivery, mentoring, cross-team coordination
+**[AI-Assisted URL Shortener](https://github.com/JugalMahendra/CS-ai-assisted-url-shortener)** — production-style short-link service: collision-free Base62 codes, 302 redirects, transactional click analytics, expiry handling, and a partial SSRF guard stated honestly in the README. Java 21, Spring Boot, PostgreSQL, Flyway, OpenAPI. 86 tests (unit + Testcontainers), CI on every push, MIT licensed, architecture and limitations documented.
 
-### Selected engineering work
+**[ChoreQuest AI](https://jugalmahendra.github.io/chorequest.html)** — multi-agent family task coordination: an Orchestrator agent and a Motivator agent acting on shared state through six MCP tools with structured contracts, instead of free-form text parsing. Independent GenAI project; architecture case study and live application linked.
 
-#### [AI-Assisted URL Shortener](https://github.com/JugalMahendra/CS-ai-assisted-url-shortener)
+**[Professional Portfolio](https://jugalmahendra.github.io)** — enterprise engineering background, modernization and AI project highlights, and case studies, including the engineering lessons behind the projects above.
 
-An independent Java/Spring Boot backend project featuring short-link creation, redirects, PostgreSQL persistence, Flyway migrations, click analytics, and automated testing. This repository offers a practical view of my API design and backend engineering approach.
+*Building next: a public, sample-data reference for strangler-fig modernization of a legacy JSP/monolith application to Spring Boot, with reversible cutover — the pattern behind my enterprise work, shown without client detail.*
 
-#### [ChoreQuest AI — Multi-Agent Case Study](https://jugalmahendra.github.io/chorequest.html)
+## Professional highlights
 
-An independent AI-assisted family task-management project exploring an Orchestrator agent, a Motivator agent, MCP tools, task assignments, and experience-based rewards.
+- Legacy modernization: JSP/monolith applications migrated to Java 21 and Spring-based microservices, with reversible cutover and production support through the transition.
+- Production reliability: observability with Splunk and Grafana, systematic root cause analysis, and incident reduction on high-availability enterprise systems.
+- Backend performance: Redis caching, asynchronous processing with CompletableFuture, concurrency tuning, and API design for scale.
+- Technical leadership: architecture discussions, code reviews, Agile delivery, mentoring, and cross-team coordination across distributed teams.
+- Modernization work associated with an approximately 70% application performance improvement.
+- 98% on-schedule delivery across enterprise initiatives involving technical coordination and release planning.
 
-- [Read the architecture case study](https://jugalmahendra.github.io/chorequest.html)
-- [Explore the live application](https://chorequest-web-bay.vercel.app/)
+## Stack
 
-#### [Professional Portfolio](https://jugalmahendra.github.io/)
+- **Backend:** Java 8–21, Spring Boot, Spring Security, Spring Data JPA, REST APIs, microservices, Redis
+- **Data:** SQL, PostgreSQL, Flyway, Oracle
+- **Delivery & operations:** Jenkins, GitHub Actions, Docker, Ansible, CI/CD, Splunk, Grafana
+- **AI engineering (independent projects):** Python, OpenAI APIs, LangChain, RAG, MCP tool integration, multi-agent orchestration
+- **Testing:** JUnit, integration testing, Testcontainers
 
-My enterprise engineering background, project highlights, and professional contact information.
+## Engineering approach
 
-### Engineering impact
+- Modernize in reversible steps: strangler-fig migration over big-bang rewrites.
+- Treat retries, idempotency, authorization, observability, and rollback as product requirements, not afterthoughts.
+- State limitations plainly: a documented partial guard beats an undocumented claim of completeness.
+- AI accelerates, the engineer owns correctness: generated code gets the same tests, reviews, and traceability as hand-written code.
 
-- Contributed to enterprise Java modernization work associated with an approximately **70% application performance improvement**.
-- Supported production troubleshooting and reliability improvements through monitoring, log analysis, and root cause analysis.
-- Reported **98% on-schedule delivery** across enterprise initiatives involving technical coordination and release planning.
+## Connect
 
-### Connect
-
-- 🌐 **Portfolio:** [jugalmahendra.github.io](https://jugalmahendra.github.io/)
-- 💼 **LinkedIn:** [Jugal Mahendra](https://www.linkedin.com/in/jugal-mahendra/)
-- ✉️ **Email:** [jugalmahendra@gmail.com](mailto:jugalmahendra@gmail.com)
-
-*I am interested in opportunities involving senior Java backend engineering, technical leadership, enterprise modernization, and practical AI-enabled systems.*
+[Portfolio](https://jugalmahendra.github.io) · [LinkedIn](https://www.linkedin.com/in/jugal-mahendra) · jugalmahendra@gmail.com
