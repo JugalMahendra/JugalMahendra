@@ -4,7 +4,7 @@
 
 I build, modernize, and run enterprise Java systems: 18+ years in backend engineering, including 12+ years supporting Apple through Infosys and IT-SCIENT, and earlier work for HP through ValueLabs. My focus is legacy modernization to Java 21 / Spring Boot microservices, secure REST APIs, and production reliability — with independent Generative AI projects (RAG, MCP, multi-agent) built on the same engineering discipline.
 
-Austin, Texas area · [Portfolio](https://jugalmahendra.github.io) · [LinkedIn](https://www.linkedin.com/in/jugal-mahendra) · jugalmahendra@gmail.com
+Austin, Texas area · [Portfolio](https://jugalmahendra.github.io) · [LinkedIn](https://www.linkedin.com/in/jugal-mahendra)
 
 ## Featured projects
 
@@ -42,4 +42,4 @@ Austin, Texas area · [Portfolio](https://jugalmahendra.github.io) · [LinkedIn]
 
 ## Connect
 
-[Portfolio](https://jugalmahendra.github.io) · [LinkedIn](https://www.linkedin.com/in/jugal-mahendra) · jugalmahendra@gmail.com
+[Portfolio](https://jugalmahendra.github.io) · [LinkedIn](https://www.linkedin.com/in/jugal-mahendra)
